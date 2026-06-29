@@ -8,9 +8,9 @@
 Laboratorio de firewall con **Cisco ASA 5506-X**: NAT/PAT, DHCP, VLANs con trunking, VPN site-to-site IPsec y endurecimiento (MPF, NAT estático, Telnet).
 
 > **Integrantes del grupo**
-> - Integrante 1: _______________________
-> - Integrante 2: _______________________
-> - Integrante 3: _______________________
+> - Integrante 1: Abraham Castro
+> - Integrante 2: Bárbara Saavedra
+> - Integrante 3: Lisandra Gonzalez
 
 ---
 
